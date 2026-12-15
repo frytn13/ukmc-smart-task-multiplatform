@@ -1,0 +1,57 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+local.properties
+credentials.json
+secrets.json
+
+# Flutter and Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+
+# Android and Gradle generated files
+.gradle/
+.cxx/
+captures/
+*.iml
+
+# Release binaries
+*.apk
+*.aab
+*.zip
+*.tar.gz
+
+# Database files and backups
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.bak
+*.backup
+
+# Editor and temporary files
+.idea/
+.vscode/
+.DS_Store
+*.log
+*.tmp
+*~
+__pycache__/
+
+# Local submission workspace
+/Pengumpulan/
