@@ -1,60 +1,127 @@
 # UKMC Smart Task Multi-Platform
 
-Aplikasi pengelolaan tugas berbasis Flutter untuk
-Android dan Web dengan PHP REST API dan MySQL.
+Aplikasi pengelolaan tugas berbasis Flutter untuk Android
+dan Web dengan PHP REST API dan MySQL.
 
-Project Praktikum Pertemuan 15
-Pemrograman Berbasis Mobile
-Program Studi Informatika
-Universitas Katolik Musi Charitas
+## Identitas Mahasiswa
+
+| Keterangan | Informasi |
+| --- | --- |
+| Nama | Marselinus Dewadaru |
+| NIM | 2313012 |
+| Program Studi | Informatika |
+| Universitas | Universitas Katolik Musi Charitas |
+| Mata Kuliah | Pemrograman Berbasis Mobile |
+| Praktikum | Pertemuan 15 |
+| Versi | 1.0.0 |
+
+## Akses Aplikasi
+
+- [Website UKMC Smart Task](https://ukmc-smart-task-multiplatform.wasmer.app/)
+- [Unduh Android APK](https://github.com/frytn13/ukmc-smart-task-multiplatform/releases/tag/v1.0.0)
+- [REST API](https://ukmc-smart-task-multiplatform.wasmer.app/tasks.php)
+- [Health Check](https://ukmc-smart-task-multiplatform.wasmer.app/health.php)
+
+## Deskripsi
+
+UKMC Smart Task merupakan aplikasi pengelolaan tugas
+yang dapat digunakan pada Android dan Web.
+
+Kedua platform menggunakan REST API dan database
+yang sama. Perubahan data dapat ditampilkan pada
+platform lain setelah pengguna melakukan refresh.
 
 ## Fitur
 
-- Dashboard dan statistik tugas.
-- Tambah, tampilkan, edit, dan hapus tugas.
-- Status selesai dan belum selesai.
+- Dashboard statistik tugas.
+- Tambah, lihat, edit, dan hapus tugas.
 - Priority Low, Medium, dan High.
 - Deadline tugas.
-- Filter berdasarkan status.
-- Responsive dan adaptive navigation.
-- Sinkronisasi Android dan Web melalui REST API.
+- Status selesai dan belum selesai.
+- Filter Semua, Belum, dan Selesai.
+- Progres penyelesaian tugas.
+- Responsive layout.
+- Adaptive navigation.
+- Sinkronisasi Android dan Web.
 
 ## Teknologi
 
 | Komponen | Teknologi |
 | --- | --- |
-| Mobile | Flutter dan Dart |
-| Web | Flutter Web |
+| Frontend | Flutter dan Dart |
+| UI | Material 3 |
 | Backend | PHP Native |
-| Database development | MariaDB |
-| Database deployment | MySQL |
+| Komunikasi | REST API dan JSON |
+| Database lokal | MariaDB |
+| Database online | MySQL 8.4 |
 | Hosting | Wasmer Edge |
+| Version Control | Git dan GitHub |
 | Distribusi APK | GitHub Releases |
 
-## Struktur Project
+## Arsitektur
 
-- `ukmc_smart_task_multiplatform/`: source code Flutter.
-- `backend_api/`: REST API dan database schema.
-- `public/`: public document root PHP dan Flutter Web.
-- `app.yaml`: konfigurasi aplikasi Wasmer.
-- `wasmer.toml`: konfigurasi paket Wasmer.
+    Android APK       Flutter Web
+         |                 |
+         +--------+--------+
+                  |
+              HTTPS API
+                  |
+              PHP Native
+                  |
+                MySQL
 
-## Status
+## Struktur Repository
 
-Pengembangan lokal Android dan Web telah selesai.
-Deployment publik dan APK release sedang dipersiapkan.
+    ukmc-smart-task-multiplatform/
+    ├── ukmc_smart_task_multiplatform/
+    ├── backend_api/
+    ├── public/
+    ├── docs/
+    ├── app.yaml
+    ├── wasmer.toml
+    ├── CHANGELOG.md
+    └── README.md
 
-## Penggunaan
+## Dokumentasi
 
-Website dan APK release akan tersedia setelah
-deployment dan konfigurasi API HTTPS selesai.
+- [Dokumentasi Screenshot (ZIP)](docs/Dokumentasi-Screenshot-UKMC-Smart-Task.zip)
+- [Arsitektur Sistem](docs/ARCHITECTURE.md)
+- [REST API](docs/API_DOCUMENTATION.md)
+- [Instalasi dan Penggunaan](docs/INSTALLATION.md)
+- [Deployment](docs/DEPLOYMENT.md)
+- [Hasil Pengujian](docs/TESTING.md)
+- [Pertanyaan Pemahaman](docs/PERTANYAAN_PEMAHAMAN.md)
+- [Changelog](CHANGELOG.md)
 
-Database publik ditujukan untuk demonstrasi praktikum.
+Arsip dokumentasi berisi 36 screenshot Android,
+Web, responsive UI, deployment Wasmer, dan production.
+
+## Hasil Pengembangan
+
+| Pengujian | Hasil |
+| --- | --- |
+| Backend assertions | 78/78 PASS |
+| Flutter unit tests | 55/55 PASS |
+| Flutter widget tests | 9/9 PASS |
+| Flutter analyze | No issues found |
+| Android release build | PASS |
+| Flutter Web release build | PASS |
+| Deployment Wasmer | PASS |
+| Konektivitas Android dan Web | PASS |
+
+## Batasan
+
+Aplikasi ditujukan untuk demonstrasi akademik.
+API belum memiliki autentikasi dan seluruh pengguna
+mengakses database demonstrasi bersama.
+
+Sinkronisasi dilakukan melalui refresh, bukan WebSocket.
+
+APK menggunakan debug signing untuk distribusi praktikum,
+bukan publikasi Google Play.
+
 Jangan memasukkan data pribadi atau informasi sensitif.
 
-## Dokumentasi Screenshot
+## Video Demonstrasi
 
-Dokumentasi mencakup 36 screenshot Android, Web,
-responsive UI, deployment Wasmer, dan production.
-
-[Unduh Dokumentasi Screenshot (ZIP)](docs/Dokumentasi-Screenshot-UKMC-Smart-Task.zip)
+Belum dilampirkan.
