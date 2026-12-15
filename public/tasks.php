@@ -5,7 +5,7 @@ declare(strict_types=1);
 ini_set('display_errors', '0');
 
 $paths = [
-    __DIR__ . '/../../backend_api/tasks.php',
+    __DIR__ . '/../backend_api/tasks.php',
     '/backend/tasks.php',
 ];
 

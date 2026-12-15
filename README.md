@@ -1,6 +1,7 @@
 # UKMC Smart Task Multi-Platform
 
-Aplikasi pengelolaan tugas berbasis Flutter untuk Android dan Web dengan PHP REST API dan database MySQL.
+Aplikasi pengelolaan tugas berbasis Flutter untuk
+Android dan Web dengan PHP REST API dan MySQL.
 
 Project Praktikum Pertemuan 15
 Pemrograman Berbasis Mobile
@@ -34,14 +35,14 @@ Universitas Katolik Musi Charitas
 
 - `ukmc_smart_task_multiplatform/`: source code Flutter.
 - `backend_api/`: REST API dan database schema.
-- `deployment/`: public document root untuk hosting.
+- `public/`: public document root PHP dan Flutter Web.
 - `app.yaml`: konfigurasi aplikasi Wasmer.
 - `wasmer.toml`: konfigurasi paket Wasmer.
 
 ## Status
 
 Pengembangan lokal Android dan Web telah selesai.
-Deployment publik dan release APK sedang dipersiapkan.
+Deployment publik dan APK release sedang dipersiapkan.
 
 ## Penggunaan
 
