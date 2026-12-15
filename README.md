@@ -51,3 +51,10 @@ deployment dan konfigurasi API HTTPS selesai.
 
 Database publik ditujukan untuk demonstrasi praktikum.
 Jangan memasukkan data pribadi atau informasi sensitif.
+
+## Dokumentasi Screenshot
+
+Dokumentasi mencakup 36 screenshot Android, Web,
+responsive UI, deployment Wasmer, dan production.
+
+[Unduh Dokumentasi Screenshot (ZIP)](docs/Dokumentasi-Screenshot-UKMC-Smart-Task.zip)
